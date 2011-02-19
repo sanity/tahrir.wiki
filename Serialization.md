@@ -9,7 +9,7 @@ So, we decided to implement something similar that can take Java objects and ser
 
 As you can see, Tahrir serialization achieves anything from a 2X to a 20X improvement over stock Java serialization, and its just as easy to use, perhaps even easier!
 
-All code within the tahrir.io.serialization package is released under the Lesser Gnu Public License version 3.0, see [here](http://www.gnu.org/copyleft/lesser.html).
+All code within the tahrir.io.serialization package is released under the Lesser Gnu Public License version 3.0, see [here](http://www.gnu.org/copyleft/lesser.html).  You'll find that it is very self-contained, so if someone wants to add the serialization code to a public Maven repository, please let us know and we'll advertise it here.  Of course, as with all Tahrir source code, patches are always welcome.
 
 # Limitations
 
@@ -24,4 +24,4 @@ If you want to serialize an unsupported type of object, you just need to create 
 See the [Serialization unit tests](https://github.com/sanity/tahrir/tree/master/src/test/java/tahrir/io/serialization) for some examples of how to use Tahrir serialization.
 
 # Source
-The source code for Tahrir's serialization package can be found [here](https://github.com/sanity/tahrir/tree/master/src/main/java/tahrir/io/serialization).  You'll find that it is very self-contained, we may break this out into its own separate project at some point in the future.
+The source code for Tahrir's serialization package can be found [here](https://github.com/sanity/tahrir/tree/master/src/main/java/tahrir/io/serialization).
