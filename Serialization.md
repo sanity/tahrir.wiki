@@ -9,6 +9,8 @@ So, we decided to implement something similar that can take Java objects and ser
 
 As you can see, Tahrir serialization achieves anything from a 2X to a 20X improvement over stock Java serialization, and its just as easy to use, perhaps even easier!
 
+All code within the tahrir.io.serialization package is released under the Lesser Gnu Public License version 3.0, see [here](http://www.gnu.org/copyleft/lesser.html).
+
 # Limitations
 
 As with Google Gson, some objects can only be serialized if you explicitly tell Tahrir how to do it.  In particular, Tahrir cannot automatically serialize objects that contain circular references.  
