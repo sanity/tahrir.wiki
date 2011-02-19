@@ -7,7 +7,7 @@ So, we decided to implement something similar that can take Java objects and ser
     Collections types serialized to 53 bytes, compared to 379 bytes for stock serialization.
     Object types serialized to 14 bytes, compared to 280 bytes for stock serialization.
 
-As you can see, Tahrir serialization achieves anything from a 2X to a 20X improvement over stock Java serialization!
+As you can see, Tahrir serialization achieves anything from a 2X to a 20X improvement over stock Java serialization, and its just as easy to use, perhaps even easier!
 
 # Limitations
 
