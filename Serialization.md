@@ -11,7 +11,11 @@ As you can see, Tahrir serialization achieves anything from a 2X to a 20X improv
 
 # Limitations
 
-As with Google Gson, Tahrir serialization must place some restrictions on what can be serialized.  In particular, Tahrir cannot serialize objects that contain circular references, in fact that will result in a stack overflow.  Also, Tahrir cannot serialize classes with generic types, unless they are explicitly supported (as with any subclass of Map and Collection), or you register a new [TahrirSerializer](https://github.com/sanity/tahrir/blob/master/src/main/java/tahrir/io/serialization/TahrirSerializer.java) for them.
+As with Google Gson, some objects can only be serialized if you explicitly tell Tahrir how to do it.  In particular, Tahrir cannot automatically serialize objects that contain circular references.  
+
+Also, Tahrir cannot automatically serialize classes with generic types, although common Java interfaces like Map and Connection already have built-in support.
+
+If you want to serialize an unsupported type of object, you just need to create and register a [TahrirSerializer](https://github.com/sanity/tahrir/blob/master/src/main/java/tahrir/io/serialization/TahrirSerializer.java) for it, its very easy.
 
 # Simple usage example
 
