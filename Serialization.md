@@ -13,7 +13,7 @@ All code within the tahrir.io.serialization package is released under the Lesser
 
 # Limitations
 
-As with Google Gson, some objects can only be serialized if you explicitly tell Tahrir how to do it.  In particular, Tahrir cannot automatically serialize objects that contain circular references.  
+This serialization framework is not intended to serialize arbitrary Java objects.  As with Google Gson, some objects can only be serialized if you explicitly tell Tahrir how to do it.  In particular, Tahrir cannot automatically serialize objects that contain circular references.
 
 Also, Tahrir cannot automatically serialize classes with generic types, although common Java interfaces like Map and Connection already have built-in support.
 
