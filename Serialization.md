@@ -13,7 +13,7 @@ All code within the tahrir.io.serialization package is released under the Lesser
 
 # Limitations
 
-This serialization framework is not intended to serialize arbitrary Java objects, if that is what you need you should look at [Kyro](http://code.google.com/p/kryo/).  As with Google Gson, some objects can only be serialized if you explicitly tell Tahrir how to do it.  In particular, Tahrir cannot automatically serialize objects that contain circular references.  That being said, dedicated serializers are provided for common collections types, including all subclasses of Collection and Map, and it is easy to add more.
+This serialization framework is not intended to serialize arbitrary Java objects, if that is what you need you should look at [Kyro](http://code.google.com/p/kryo/).  As with Google Gson, some objects can only be serialized if you explicitly tell Tahrir how to do it.  In particular, Tahrir cannot automatically serialize objects that contain circular references.  That being said, dedicated serializers are provided for common collections types, including all subclasses of Collection and Map, and it is easy to add more.  In practice, Tahrir can serialize most things you might want to serialize out of the box.
 
 Also, Tahrir cannot automatically serialize classes with generic types, although common Java interfaces like Map and Connection already have built-in support.
 
