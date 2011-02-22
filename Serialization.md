@@ -7,7 +7,7 @@ So, we decided to implement something similar that can take Java objects and ser
     Collections types serialized to 53 bytes, compared to 379 bytes for stock serialization.
     Object types serialized to 14 bytes, compared to 280 bytes for stock serialization.
 
-As you can see, Tahrir serialization achieves anything from a 2X to a 20X improvement over stock Java serialization, and its just as easy to use, perhaps even easier!
+This is a very rudimentary benchmark, but as you can see, Tahrir serialization achieves anything from a 2X to a 20X improvement over stock Java serialization, and its just as easy to use, perhaps even easier!  
 
 All code within the tahrir.io.serialization package is released under the Lesser Gnu Public License version 3.0, see [here](http://www.gnu.org/copyleft/lesser.html).  You'll find that it is very self-contained, so if someone wants to add the serialization code to a public Maven repository, please let us know and we'll advertise it here.  Of course, as with all Tahrir source code, patches are always welcome.
 
