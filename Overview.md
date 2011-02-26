@@ -1,4 +1,4 @@
-**Note:** *This is a rather rushed description of my intentions for Tahrir's architecture.  I would spend more time on documentation, but I think its more important to get to a working prototype quickly.*
+**Note:** *This is a rather rushed description of my intentions for Tahrir's architecture.  I would spend more time on documentation, but I think its more important to get to a working prototype quickly.  If you have questions, just join #tahrir on irc.freenode.net and ask me.*
 
 ### Introduction
 
