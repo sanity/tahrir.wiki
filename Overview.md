@@ -4,7 +4,7 @@
 
 Tahrir will be a distributed, decentralized, scalable, and anonymous "workalike" for Twitter.  I'll elaborate on each of those here.  For a comparison with existing anonymous systems like Tor and Freenet see [[Comparisons]].  For some planned post-initial-release features see [[Future Capabilities]].
 
-## Small world routing
+# Small world routing
 
 Tahrir will rely on a self-organizing small world network (like Freenet) to achieve scalable routing and broadcast of messages between peers.  If Tahrir was the Internet, this would be its IP layer.  It does not offer anonymity, although may offer a degree of obscurity as messages are relayed between peers and encrypted.
 
@@ -12,7 +12,7 @@ This approach has the added benefit that it can operate both in situations where
 
 This lowest-level of the Tahrir stack will operate over the UDP protocol.  It is intended to have no easily discernible features, such as running on a specific UDP port, or having identifiable header information, although this quality in-itself may make it stand out.  Nonetheless, steganography is not a goal for our initial release, although it could be added later, perhaps making Tahrir traffic imitate VoIP or video-game traffic.
 
-### Onion routing
+# Onion routing
 
 Like Tor and I2P, Tahrir will offer its users the ability to route their messages through [onion routing](http://en.wikipedia.org/wiki/Onion_routing).  This onion routing system will be built on-top of the small-world routing layer.
 
@@ -28,9 +28,12 @@ Tahrir's peers will learn about new relays through a variety of mechanisms, incl
 
 ## Tweet transmission
 
-### Store and forward
+### Naive broadcast
 
 In its earliest released form, Tahrir will use a system similar to Usenet for distributing tweets.  Basically the idea is that each "tweet" has a "time since useful" (TSU) integer associated with it, which is decremented every time a tweet is forwarded to another Tahrir node.
 
 Typically any node will have a long list of tweets it might want to broadcast to other peers, but these broadcasts are constrained by Tahrir's low bandwidth threshold.  It will always start with the one with the lowest TSU value.  If a node's user reads the tweet, then the TSU value is reset to 0.
 
+### Subscribe
+
+In this version, Tahrir nodes can register their interest in particular tweets, which then propagate "upstream".  A node that has registered a specific interest in tweets by a particular author will always take priority over naive broadcast.
