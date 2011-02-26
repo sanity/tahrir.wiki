@@ -1,0 +1,10 @@
+Tahrir will be a distributed, decentralized, scalable, and anonymous "workalike" for Twitter.  I'll elaborate on each of those here.  For a comparison with existing anonymous systems like Tor and Freenet see [[Comparisons]].  For some planned post-initial-release features see [[Future Capabilities]].
+
+### Distributed : Small world routing
+
+Tahrir will rely on a self-organizing small world network (like Freenet) to achieve scalable routing and broadcast of messages between peers.  If Tahrir was the Internet, this would be its IP layer.  It does not offer anonymity, although may offer a degree of obscurity as messages are relayed between peers and encrypted.
+
+This approach has the added benefit that it can operate both in situations where the connections between peers can be chosen by the algorithm, and situations where they are not (as in a "darknet").  Please see [Oskar Sandberg's thesis](http://freenetproject.org/papers/lic.pdf) for further information on this.
+
+This lowest-level of the Tahrir stack will operate over the UDP protocol.  It is intended to have no easily discernible features, such as running on a specific UDP port, or having identifiable header information, although this quality in-itself may make it stand out.  Nonetheless, steganography is not a goal for our initial release, although it could be added later, perhaps making Tahrir traffic imitate VoIP or video-game traffic.
+
