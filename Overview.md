@@ -1,4 +1,4 @@
-**Note:** *This is a rather rushed description of my intentions for Tahrir's architecture.  I would spend more time on documentation, but I think its more important to get to a working prototype quickly.  The goal of this document then is more to convince people that Tahrir has a chance of achieving its lofty goals, rather than comprehensively documenting the architecture.*
+**Note:** *This is a rather rushed description of my intentions for Tahrir's architecture.  I would spend more time on documentation, but I think its more important to get to a working prototype quickly.*
 
 ### Introduction
 
