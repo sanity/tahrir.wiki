@@ -10,3 +10,11 @@ The algorithms we've selected are as follows:
 
 Having decided on these primitives, the goal now is to make them as simple to use as possible.  We take advantage of Tahrir's [[Serialization]] code to make signing, encrypting, and so on as easy to use as possible.  This means that an RSA-encrypted message can just be a field in a POJO.
 
+Here is an example of how the system might be used:
+
+`Email email = new Email();`
+`MessageBody messageBody = new MessageBody("Hello world!");`
+`email.sender = myIdentity;`
+`email.signature = myIdentity.privateKey.sign(messageBody);`
+`email.encryptedMessage = myIdentity.publicKey.encrypt(messageBody);`
+
