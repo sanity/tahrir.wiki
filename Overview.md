@@ -18,3 +18,6 @@ Like Tor and I2P, Tahrir will offer its users the ability to route their message
 
 Unlike Tor and I2P, Tahrir has much less stringent latency requirements (due to its Usenet-like "store and forward" approach, described below), and this makes timing attacks, one of the most serious challenges faced by Tor and I2P, much more difficult.  People are a lot more tolerant of a delayed tweet than they are about a delayed web-page loading.
 
+A critical issue for onion routing systems is relay selection.  If an adversary can get you to choose relays they control, then they can break your anonymity.
+
+Tahrir's peers will learn about new relays through a variety of mechanisms.  Its relay-selection system will use multiple heuristics to make it as unlikely as possible for an adversary to control all of the relays you use.
