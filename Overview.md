@@ -20,4 +20,4 @@ Unlike Tor and I2P, Tahrir has much less stringent latency requirements (due to 
 
 A critical issue for onion routing systems is relay selection.  If an adversary can get you to choose relays they control, then they can break your anonymity.
 
-Tahrir's peers will learn about new relays through a variety of mechanisms.  Its relay-selection system will use multiple heuristics to make it as unlikely as possible for an adversary to control all of the relays you use.
+Tahrir's peers will learn about new relays through a variety of mechanisms, including from other Tahrir peers.  Its relay-selection system will use multiple heuristics to make it as unlikely as possible for an adversary to control all of the relays you use, by ensuring that they are "diverse" according to a variety of metrics.
