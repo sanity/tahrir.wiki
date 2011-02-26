@@ -1,3 +1,5 @@
+*This is a rather rushed description of my intentions for Tahrir's architecture.  I would spend more time on documentation, but I think its more important to get to a working prototype quickly.  The goal of this document then is more to convince people that Tahrir has a chance of achieving its lofty goals, rather than comprehensively documenting the architecture.*
+
 Tahrir will be a distributed, decentralized, scalable, and anonymous "workalike" for Twitter.  I'll elaborate on each of those here.  For a comparison with existing anonymous systems like Tor and Freenet see [[Comparisons]].  For some planned post-initial-release features see [[Future Capabilities]].
 
 ### Small world routing
