@@ -1,10 +1,10 @@
 **Note:** *This is a rather rushed description of my intentions for Tahrir's architecture.  I would spend more time on documentation, but I think its more important to get to a working prototype quickly.  If you have questions, just join #tahrir on irc.freenode.net and ask me.*
 
-### Introduction
+# Introduction
 
 Tahrir will be a distributed, decentralized, scalable, and anonymous "workalike" for Twitter.  I'll elaborate on each of those here.  For a comparison with existing anonymous systems like Tor and Freenet see [[Comparisons]].  For some planned post-initial-release features see [[Future Capabilities]].
 
-### Small world routing
+## Small world routing
 
 Tahrir will rely on a self-organizing small world network (like Freenet) to achieve scalable routing and broadcast of messages between peers.  If Tahrir was the Internet, this would be its IP layer.  It does not offer anonymity, although may offer a degree of obscurity as messages are relayed between peers and encrypted.
 
@@ -25,3 +25,12 @@ Tor makes all relays publicly available to everyone, but this has the unfortunat
 I2P employs a more sophisticated mechanism involving a "distributed hashtable", however this mechanism may be quite easy to disrupt and/or corrupt.
 
 Tahrir's peers will learn about new relays through a variety of mechanisms, including from other Tahrir peers.  Its relay-selection system will use multiple heuristics to make it as unlikely as possible for an adversary to control all of the relays you use, by ensuring that they are "diverse" according to a variety of metrics (source, IP address if we know it, etc).
+
+## Tweet transmission
+
+### Store and forward
+
+In its earliest released form, Tahrir will use a system similar to Usenet for distributing tweets.  Basically the idea is that each "tweet" has a "time since useful" (TSU) integer associated with it, which is decremented every time a tweet is forwarded to another Tahrir node.
+
+Typically any node will have a long list of tweets it might want to broadcast to other peers, but these broadcasts are constrained by Tahrir's low bandwidth threshold.  It will always start with the one with the lowest TSU value.  If a node's user reads the tweet, then the TSU value is reset to 0.
+
