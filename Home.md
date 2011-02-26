@@ -1,4 +1,6 @@
-Tahrir will be decentralized anonymous Twitter, from the crazy fool that brought you Freenet.  It is early days but I'm making [rapid progress](https://github.com/sanity/tahrir/commits/master).
+# Introduction
+
+Tahrir aims to be a distributed, decentralized, scalable, and anonymous "workalike" for Twitter.  Please see [[Overview]] for more information.
 
 * [[Architecture]]
 * [[Frequently Asked Questions]]
