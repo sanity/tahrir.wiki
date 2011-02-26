@@ -12,10 +12,10 @@ Having decided on these primitives, the goal now is to make them as simple to us
 
 Here is an example of how the system might be used:
 
-<code>
+<pre>
 Email email = new Email();
 MessageBody messageBody = new MessageBody("Hello world!");
 email.sender = myIdentity;
 email.signature = myIdentity.privateKey.sign(messageBody);
 email.encryptedMessage = myIdentity.publicKey.encrypt(messageBody);
-</code>
+</pre>
