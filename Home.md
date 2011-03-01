@@ -1,6 +1,8 @@
 # Introduction
 
-Tahrir aims to be a distributed, decentralized, scalable, and anonymous "workalike" for Twitter.
+Tahrir aims to be a distributed, decentralized, scalable, and anonymous "workalike" for Twitter.  It is at an early stage of development, but progress is rapid.
+
+If you are a proficient Java developer, you can help.  Please review the [Issues](https://github.com/sanity/tahrir/issues) and take a look at the [Source](https://github.com/sanity/tahrir).
 
 * [[Overview]]
 * [[Design Philosophy]]
