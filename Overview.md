@@ -34,6 +34,6 @@ In its earliest released form, Tahrir will use a system similar to Usenet for di
 
 Typically any node will have a long list of tweets it might want to broadcast to other peers, but these broadcasts are constrained by Tahrir's low bandwidth threshold.  It will always start with the one with the lowest TSU value.  If a node's user reads the tweet, then the TSU value is reset to 0.
 
-### Subscribe
+### Subscription
 
-In this version, Tahrir nodes can register their interest in particular tweets, which then propagate "upstream".  A node that has registered a specific interest in tweets by a particular author will always take priority over naive broadcast.
+In this version, Tahrir nodes can register their interest in particular tweets, which then propagate "upstream".  A node that has registered a specific interest in tweets by a particular author will always take priority over naive broadcast.  Obviously this approach will be far more scalable than naive broadcast.
