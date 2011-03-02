@@ -2,7 +2,9 @@
 
 # Introduction
 
-Tahrir will be a distributed, decentralized, scalable, and anonymous "workalike" for Twitter.  I'll elaborate on each of those here.  For a comparison with existing anonymous systems like Tor and Freenet see [[Comparisons]].  For some planned post-initial-release features see [[Future Capabilities]].  You can also read about our [[Design Philosophy]].
+Tahrir will be a distributed, decentralized, scalable, and anonymous "workalike" for Twitter.  Unlike Twitter it will be software that you download and run on your Internet-connected desktop computer or laptop (and later your cellphone).
+
+I'll elaborate on each of our design goals here.  For a comparison with existing anonymous systems like Tor and Freenet see [[Comparisons]].  For some planned post-initial-release features see [[Future Capabilities]].  You can also read about our [[Design Philosophy]].
 
 # Small-world routing
 
