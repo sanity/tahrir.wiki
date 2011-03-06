@@ -8,4 +8,4 @@ If you are a proficient Java developer, you can help.  Please review the [Issues
 * [[Design Philosophy]]
 * [[Architecture]]
 * [[Frequently Asked Questions]]
-* [[Mailing list]]
+* [Mailing list](https://groups.google.com/forum/?pli=1#!forum/tahrir-development)
