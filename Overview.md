@@ -8,7 +8,7 @@ I'll elaborate on each of our design goals here.  For a comparison with existing
 
 # Small-world routing
 
-Tahrir will rely on a self-organizing small world network (like Freenet) to achieve scalable routing and broadcast of messages between peers.  If Tahrir was the Internet, this would be its IP layer.  It does not offer anonymity, although may offer a degree of obscurity as messages are relayed between peers and encrypted.
+Tahrir will rely on a self-organizing small world network (like Freenet) to achieve scalable routing and broadcast of messages between peers.  If Tahrir was the Internet, this would be its IP layer.  This layer does not offer anonymity, although may offer a degree of obscurity as messages are relayed between peers and encrypted.
 
 This approach has the added benefit that it can operate both in situations where the connections between peers can be chosen by the algorithm, and situations where they are not (as in a "darknet").  Please see [Oskar Sandberg's thesis](http://freenetproject.org/papers/lic.pdf) for further information on this.
 
