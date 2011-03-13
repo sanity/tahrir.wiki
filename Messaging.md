@@ -4,4 +4,4 @@ Tahrir's approach to messaging, like all of Tahrir's building blocks, is intende
 
 To achieve this, as with Tahrir's serialization mechanism, Tahrir is unafraid to make full-use of Java's reflection functionality, to make life as easy as possible for users of the messaging framework.
 
-_todo: explain use of proxy objects_
+Tahrir's approach is similar to the [RPC implementation used in GWT](http://code.google.com/webtoolkit/doc/1.6/DevGuideServerCommunication.html).  [Dynamic proxy classes](http://download.oracle.com/javase/1.4.2/docs/guide/reflection/proxy.html) are used to allow messages to be sent to remote Tahrir nodes just by calling a method, as if it was a local object.
