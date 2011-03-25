@@ -6,6 +6,10 @@ Tahrir will be a distributed, decentralized, scalable, and anonymous "workalike"
 
 I'll elaborate on each of our design goals here.  For a comparison with existing anonymous systems like Tor and Freenet see [[Comparisons]].  For some planned post-initial-release features see [[Future Capabilities]].  You can also read about our [[Design Philosophy]].
 
+# Low-bandwidth usage
+
+We want people to keep Tahrir running even when they aren't using it.  To encourage this, its important that Tahrir use a negligible amount of bandwidth.  Therefore, on a broadband connection, Tahrir will typically use less than 1k/sec of bandwidth.  On a dialup, it will use even less.
+
 # Small-world routing
 
 Tahrir will rely on a self-organizing small world network (like Freenet) to achieve scalable routing and broadcast of messages between peers.  If Tahrir was the Internet, this would be its IP layer.  This layer does not offer anonymity, although may offer a degree of obscurity as messages are relayed between peers and encrypted.
