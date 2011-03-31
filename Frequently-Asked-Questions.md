@@ -5,6 +5,7 @@
 ### How does a user subscribe to a feed? E.g. if I want to follow you, how would I do that?
 
 Several methods:
+
 * Cut and paste my "feed public key" into Tahrir's user interface, it will be a string of about 350 random characters
 * Download my feed public key as a file, it will be automatically imported into Tahrir
 * You might see one of my tweets if searching on a particular topic, in which case you can follow me with a single click, just like Twitter
