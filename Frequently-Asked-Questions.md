@@ -17,6 +17,6 @@ For users in uncensored countries a list of seed nodes will be downloaded automa
 
 ## Relationship to other anti-censorship software
 
-### Is Tahrir intended to replace [Freenet](http://freenetproject.org)
+### Is Tahrir intended to replace [Freenet](http://freenetproject.org)?
 
 No.  Freenet is geared towards the sharing of "large" data, files that are potentially hundreds of megabytes of data.  Tahrir is based on something we didn't know 10 years ago when we started Freenet, which is that a communication medium consisting of only 140 character messages would be useful.  Focussing on "small" messages like this allows numerous architectural choices that weren't available to us with Freenet.  In particular, latency requirements are greatly relaxed, permitting a "store-and-forward" architecture similar to usenet.  This in-turn provides useful "cover traffic", helping to protect anonymity.
