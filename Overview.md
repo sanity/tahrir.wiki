@@ -34,6 +34,8 @@ I2P employs a more sophisticated mechanism involving a "distributed hashtable", 
 
 Tahrir's peers will learn about new relays through a variety of mechanisms, including from other Tahrir peers.  Its relay-selection system will use multiple heuristics to make it as unlikely as possible for an adversary to control all of the relays you use, by ensuring that they are "diverse" according to a variety of metrics (source, IP address if we know it, etc).
 
+Tahrir will also have the ability to spread "virally".  A friend will be able to give you a copy of Tahrir via email, or on a USB drive.  This will contain everything your computer requires to join the Tahrir network.  This avoids the fundamental problem of finding an uncensored "out of band" means to join the network initially.
+
 ## Tweet transmission
 
 ### Naive broadcast
