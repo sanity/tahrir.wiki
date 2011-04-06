@@ -16,4 +16,3 @@ Let's assume that we have the following cast of characters:
 * *trc*, a TrRemoteConnection - this class allows reliable sending and receiving of messages from a remote peer (typically over an encrypted UDP channel)
 * *trn*, a TrNet - this class wraps iface and trc in our RPC implementation
 
- 
