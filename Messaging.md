@@ -16,7 +16,7 @@ Let's assume that we have the following cast of characters:
 * *trc*, a TrRemoteConnection - this class allows reliable sending and receiving of messages from a remote peer (typically over an encrypted UDP channel)
 * *trn*, a TrNet - this class wraps iface and trc in our RPC implementation
 
-Lets create a simple TrSession with a single method that can be called by remote nodes:
+Let's create a simple TrSession with a single method that can be called by remote nodes:
 
     public static interface IncrementSession extends TrSession {
     		public void testMethod(int param);
@@ -37,3 +37,4 @@ Lets create a simple TrSession with a single method that can be called by remote
      		}
     	}
     }
+
