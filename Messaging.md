@@ -31,7 +31,8 @@ public static interface IncrementSession extends TrSession {
 		public void testMethod(final int param) {
 			System.out.println(node.networkInterface + " testMethod(" + param + ")");
 			if (param < 10) {
-				final IncrementSession remote = getTrNet().getOrCreateRemoteSession(IncrementSession.class, getSender(), 1.0);
+				final IncrementSession remote = getTrNet()
+                                 .getOrCreateRemoteSession(IncrementSession.class, getSender(), 1.0);
 				remote.testMethod(param + 1);
 			}
 		}
