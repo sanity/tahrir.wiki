@@ -35,7 +35,6 @@ public static interface IncrementSession extends TrSession {
 				remote.testMethod(param + 1);
 			}
 		}
-
 	}
 `
 
