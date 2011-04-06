@@ -17,24 +17,23 @@ Let's assume that we have the following cast of characters:
 * *trn*, a TrNet - this class wraps iface and trc in our RPC implementation
 
 Lets create a simple TrSession with a single method that can be called by remote nodes:
-`
-public static interface IncrementSession extends TrSession {
-		public void testMethod(int param);
-}
 
-public static class IncrementSessionImpl extends TrSessionImpl implements ImcrementSession {
+`public static interface IncrementSession extends TrSession {`
+`		public void testMethod(int param);`
+`}`
 
-	public IncrementSessionImpl(final Integer sessionId, final TrNode<?> node) {
-		super(sessionId, node);
-	}
+`public static class IncrementSessionImpl extends TrSessionImpl implements ImcrementSession {`
 
-	public void testMethod(final int param) {
-		System.out.println(node.networkInterface + " testMethod(" + param + ")");
-		if (param < 10) {
-			final IncrementSession remote = getTrNet()
-                                .getOrCreateRemoteSession(IncrementSession.class, getSender(), 1.0);
-			remote.testMethod(param + 1);
-		}
-	}
-}
-`
+`	public IncrementSessionImpl(final Integer sessionId, final TrNode<?> node) {`
+`		super(sessionId, node);`
+`	}`
+
+`	public void testMethod(final int param) {`
+`		System.out.println(node.networkInterface + " testMethod(" + param + ")");`
+`		if (param < 10) {`
+`			final IncrementSession remote = getTrNet()`
+`                                .getOrCreateRemoteSession(IncrementSession.class, getSender(), 1.0);`
+`			remote.testMethod(param + 1);`
+`		}`
+`	}`
+`}`
