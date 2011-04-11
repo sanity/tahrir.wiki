@@ -12,4 +12,4 @@ For this reason, rather than complicating our low-level code with unnecessary fl
 
 So, for example, rather than retaining the ability to plug-in various different cryptography algorithms, we pick the best-of-breed algorithms and stick to them.  In our case this is 256 bit AES for symmetric crypto, 2048 bit RSA for asymmetric, and SHA256 for hashing.
 
-Similarly, or serialization architecture is designed to work with simple Java POJOs, inspired by the Google GSON library.
+Similarly, our serialization architecture is designed to work with simple Java POJOs, inspired by the Google GSON library.
