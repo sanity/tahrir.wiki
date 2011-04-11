@@ -1,10 +1,14 @@
-Tahrir's connection protocol is as follows.
+Tahrir's low level messaging operates over UDP.  It has the following features:
 
-Where nodes A and B are mutually trying to establish a connection, each is aware of the other's public key:
+* Reliable sending of short (fits in a single UDP packet) and long (multiple UDP packets) is supported
+* Packets look like random data
+* Packets may be padded to thwart deep-packet-analysis, although this must occur above the TrNet level
+* Upstream bandwidth usage is strictly limited
 
-1. Both nodes send a packet containing a symmetric key encrypted with the other node's public key repeatedly.
-1. When a node receives this packet, it is decrypted, and the symmetric key is used to encrypted an Introduce packet, this is then sent to the other node.  That node notes that inbound connectivity has been established.
-1. When a node receives an introduce packet, it stops sending the symmetric key and determines that outbound connectivity has been established
-1. When both inbound and outbound connectivity are established the node determines that the connection is established
-1. All further packets are encrypted using the respective node's symmetric keys which have now been exchanged.
+And has the following possible disadvantages:
+
+* Tahrir packets may still be identifiable through stateful analysis of packet lengths and transmission patterns
+* Tahrir packets may still be identifiable on the grounds that they don't look like anything else (ie. no form of steganography has been attempted at this time)
+
+Tahrir's low-level messaging is primarily implemented by [UdpRemoteConnection.java](https://github.com/sanity/tahrir/blob/master/src/main/java/tahrir/io/net/udpV1/UdpRemoteConnection.java), through a UDP socket managed by [UdpNetworkInterface.java](https://github.com/sanity/tahrir/blob/master/src/main/java/tahrir/io/net/udpV1/UdpNetworkInterface.java).
 
