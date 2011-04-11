@@ -18,13 +18,13 @@ This approach has the added benefit that it can operate both in situations where
 
 This lowest-level of the Tahrir stack will operate over the UDP protocol.  It is intended to have no easily discernible features, such as running on a specific UDP port, or having identifiable header information, although this quality in-itself may make it stand out.  Nonetheless, steganography is not a goal for our initial release, although it could be added later, perhaps making Tahrir traffic imitate VoIP or video-game traffic.
 
-# Onion routing
+# Mixnet
 
-Like Tor and I2P, Tahrir will offer its users the ability to route their messages through [onion routing](http://en.wikipedia.org/wiki/Onion_routing).  This onion routing system will be built on-top of the small-world routing layer.
+Like Tor and I2P, Tahrir will offer its users the ability to route their messages through a Mix-Net.  This system will be built on-top of the small-world routing layer.
 
 Unlike Tor and I2P, Tahrir has much less stringent latency requirements (due to its Usenet-like "store and forward" approach, described below), and this makes timing attacks, one of the most serious challenges faced by Tor and I2P, much more difficult.  People are a lot more tolerant of a delayed tweet than they are about a delayed web-page loading.
 
-A critical issue for onion routing systems is relay selection.  If an adversary can get you to choose relays they control, then they can break your anonymity.
+A critical issue for mix-net systems is relay selection.  If an adversary can get you to choose relays they control, then they can break your anonymity.
 
 Tor makes all relays publicly available to everyone, but this has the unfortunate effect of making it trivially easy for an adversary, like the Chinese government, to block these relays the moment they show up.
 
