@@ -16,7 +16,7 @@ Tahrir's low-level messaging is primarily implemented by [UdpRemoteConnection.ja
 
 Packets are formatted as follows:
 
-<optional:symmetric key encrypted with recipient's public key><payload encrypted with symmetric key>
+[optional:symmetric key encrypted with recipient's public key][ayload encrypted with symmetric key]
 
 The optional encrypted symmetric key is only sent until a valid ACK message is received from the recipient, at which point it is assumed that the recipient is already aware of the symmetric key.
 
