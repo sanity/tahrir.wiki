@@ -9,3 +9,4 @@ If you are a proficient Java developer, you can help.  Please review the [Issues
 * [[Architecture]]
 * [[Frequently Asked Questions]]
 * [Mailing list](https://groups.google.com/forum/?pli=1#!forum/tahrir-development)
+* [@tahrirproject on Twitter](http://twitter.com/#!/tahrirproject)
