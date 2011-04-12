@@ -19,3 +19,9 @@ The adversary is assumed to be a government with control over some or all of the
 People who are definitively identified as publishing particular types of content may be subject to fines.  The adversary may run a small number of Tahrir nodes (a Sybil attack), but is not expected to invest significant time and effort on Tahrir specifically due to its relative obscurity at this stage.
  
 The adversary will not engage in deep-packet-analysis specifically tailored to detect Tahrir communications.  The adversary will not punish individuals merely for using censorship circumvention technology like Tahrir.
+
+### 2.3 Notable limitations
+
+* The Tahrir software and an initial set of "seed nodes" will probably not be downloadable from a convenient centralized source due to DNS and IP blocking.
+* Tahrir communications will be identifiable through stateful packet inspection given sufficient effort.
+* A Sybil attack comprising a sufficiently large proportion of Tahrir nodes (perhaps 20%) may be able to determine the IP address of a publisher through statistical analysis over time
