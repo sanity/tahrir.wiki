@@ -18,4 +18,4 @@ The adversary is assumed to be a government with control over some or all of the
  
 People who are definitively identified as publishing particular types of content may be subject to fines.  The adversary may run a small number of Tahrir nodes (a Sybil attack), but is not expected to invest significant time and effort on Tahrir specifically due to its relative obscurity at this stage.
  
-The adversary is not expected to engage in deep-packet-analysis specifically tailored to detect Tahrir communications.
+The adversary will not engage in deep-packet-analysis specifically tailored to detect Tahrir communications.
