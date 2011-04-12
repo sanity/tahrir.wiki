@@ -14,8 +14,8 @@ Tahrir will be released in several stages, each with successively more ambitious
  
 ### 2.2 Threat Model
  
-The adversary is assumed to be a government with control over some or all of the network infrastructure, which wishes to prevent people from sharing particular views and opinions.  They are assumed to be primarily focussed on censorship of unencrypted TCP traffic, which they do through packet filtering, IP blocking, DNS filtering, and URL filtering.
+The adversary is assumed to be a government with control over some or all of the network infrastructure, which wishes to prevent people from sharing particular views and opinions.  They are assumed to be primarily focussed on censorship of unencrypted TCP traffic, which they do through packet filtering, IP blacklists, DNS blacklists, and URL blacklists.
  
 People who are definitively identified as publishing particular types of content may be subject to fines.  The adversary may run a small number of Tahrir nodes (a Sybil attack), but is not expected to invest significant time and effort on Tahrir specifically due to its relative obscurity at this stage.
  
-The adversary will not engage in deep-packet-analysis specifically tailored to detect Tahrir communications.
+The adversary will not engage in deep-packet-analysis specifically tailored to detect Tahrir communications.  The adversary will not punish individuals merely for using censorship circumvention technology like Tahrir.
