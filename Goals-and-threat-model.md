@@ -1,10 +1,10 @@
-# 1. Overview
+# Goals and Threat model
  
 Tahrir will be released in several stages, each with successively more ambitious goals, and a more elaborate threat model.
  
-## 2. Initial release (May 2011)
+## 1. Initial release (May 2011)
  
-### 2.1 Goals
+### 1.1 Goals
  
 * Provide a censorship and disruption-resistent microblogging platform as an alternative to centralized services like Twitter.com and Facebook.com
 * Make it difficult to determine the real identities of publishers
@@ -12,7 +12,7 @@ Tahrir will be released in several stages, each with successively more ambitious
 * Scale up to thousands of published messages per day
 * Limit bandwidth usage to less than 100 bytes per second (250 megabytes per month)
  
-### 2.2 Threat Model
+### 1.2 Threat Model
  
 The adversary is assumed to be a government with control over some or all of the network infrastructure, which wishes to prevent people from sharing particular views and opinions.  They are assumed to be primarily focussed on censorship of unencrypted TCP traffic, which they do through packet filtering, IP blacklists, DNS blacklists, and URL blacklists.
  
@@ -20,7 +20,7 @@ People who are definitively identified as publishing particular types of content
  
 The adversary will not engage in deep-packet-analysis specifically tailored to detect Tahrir communications.  The adversary will not punish individuals merely for using censorship circumvention technology like Tahrir.
 
-### 2.3 Notable limitations
+### 1.3 Notable limitations
 
 * The Tahrir software and an initial set of "seed nodes" will probably not be downloadable from a convenient centralized source due to DNS and IP blocking.
 * Tahrir communications will be identifiable through stateful packet inspection given sufficient effort.
