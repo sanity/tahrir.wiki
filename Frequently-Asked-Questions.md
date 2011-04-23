@@ -16,6 +16,14 @@ Your node requires the address of at least one computer that is already part of 
 
 For users in uncensored countries a list of seed nodes will be downloaded automatically on startup from a central location.  For users in censored countries, seed nodes can be provided by a friend or other trusted source that is already using Tahrir - and do not need to be publicly known.
 
+## Project background and history
+
+### Why call it "Tahrir"?
+
+Tahrir is Arabic for "liberation", it is also the name of a major public square in Cairo, Egypt which was a focal point of the 2011 Egyptian revolution.  This revolution, and related unrest in the middle-East and North Africa in 2011 was the inspiration for this project.
+
+You can hear how it is pronounced [here](http://www.howjsay.com/index.php?word=tahrir) and [here](http://www.forvo.com/word/tahrir/).
+
 ## Relationship to other anti-censorship software
 
 ### Is Tahrir intended to replace [Freenet](http://freenetproject.org)?
