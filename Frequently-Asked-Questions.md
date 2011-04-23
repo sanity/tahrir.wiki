@@ -22,7 +22,7 @@ For users in uncensored countries a list of seed nodes will be downloaded automa
 
 Tahrir is Arabic for "liberation", it is also the name of a major public square in Cairo, Egypt which was a focal point of the 2011 Egyptian revolution.  This revolution, and related unrest in the middle-East and North Africa in 2011 was the inspiration for this project.
 
-You can hear how it is pronounced [here](http://www.howjsay.com/index.php?word=tahrir) and [here](http://www.forvo.com/word/tahrir/).  Ian (a native-English speaker) pronounces it "tah rear", with the first syllable rhyming with *ca*t.
+You can hear how it is pronounced by a native Arabic speaker [here](http://www.howjsay.com/index.php?word=tahrir) and [here](http://www.forvo.com/word/tahrir/).  The founder of this project (a native-English speaker) pronounces it "ta rear", with the first syllable pronounced like *ta*p.
 
 ## Relationship to other anti-censorship software
 
