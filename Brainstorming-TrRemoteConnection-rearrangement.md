@@ -1,4 +1,5 @@
 TrRemoteConnection
+
 * This should contain everything required to connect to a remote node (right now it doesn't contain the public key, or whether the node will accept unilateral connections)
 
 PROBLEM: If A connects to B unilaterally, then B doesn't have the ability to connect back to A because it doesn't have A's public key
