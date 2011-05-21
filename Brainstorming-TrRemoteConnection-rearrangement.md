@@ -8,4 +8,8 @@ So, we've been using TrRemoteConnection to *identify* nodes, even though we migh
 
 So, we need to separate something that *identifies* a remote node, from something that allows us to *connect* to a remote node.  eg. an IP address and port allow us to identify a remote node, but do not allow us to connect to it.
 
-Also, a node's identity may be associated with multiple mechanisms to connect to it.  Perhaps we could even have several different ways to identify a remote node.
+Also, a node's identity may be associated with multiple mechanisms to connect to it.  
+
+Worse, we could have several different identities for the same remote node.
+
+Perhaps we need a notion of node identity that isn't tied to a specific transport, meaning that IP/port isn't a good identification mechanism.
