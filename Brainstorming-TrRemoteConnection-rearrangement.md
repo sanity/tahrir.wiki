@@ -16,6 +16,9 @@ Perhaps we need a notion of node identity that isn't tied to a specific transpor
 
 So what entities do we need, and what are their properties?
 
-* Node identifier
+* TrPeerIdentity
   * This really only needs to be able to tell us when two peers are the same peer (even though we may contact them separately)
   * But, what about abuse?  Do we take a peer's word for it about its own identity?  What are the risks?
+
+* TrRemoteAddress
+  * This allows us to connect to a remote peer, and also tells us whether the remote peer must be attempting to connect to us in order for the connection to be successful (ie. does it accept unilateral connections)
