@@ -13,3 +13,9 @@ Also, a node's identity may be associated with multiple mechanisms to connect to
 Worse, we could have several different identities for the same remote node.
 
 Perhaps we need a notion of node identity that isn't tied to a specific transport, meaning that IP/port isn't a good identification mechanism.
+
+So what entities do we need, and what are their properties?
+
+* Node identifier
+  * This really only needs to be able to tell us when two peers are the same peer (even though we may contact them separately)
+  * But, what about abuse?  Do we take a peer's word for it about its own identity?  What are the risks?
