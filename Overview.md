@@ -6,6 +6,10 @@ Tahrir will be a distributed, decentralized, scalable, and anonymous "workalike"
 
 I'll elaborate on each of our design goals here, while contrasting Tahrir's design with existing anonymity systems like Freenet and Tor.  For some planned post-initial-release features see [[Future Capabilities]].  You can also read about our [[Design Philosophy]].
 
+# License
+
+Tahrir is released under the GNU General Public License version 3.
+
 # Low-bandwidth usage
 
 We want people to keep Tahrir running even when they aren't using it.  To encourage this, its important that Tahrir use a negligible amount of bandwidth.  Therefore, on a broadband connection, Tahrir will typically use less than 1k/sec of bandwidth.  On a dialup, it will use even less.
