@@ -12,6 +12,7 @@
 * JavaFX
     * Pros: Pure Java, more lightweight than Swing, can be made look a lot nicer than Swing, can be stylized using CSS - better for designers, the future of Java GUIs(?)
     * Cons: Still very young and not as mature as Swing, additional requirements on JRE, still proprietary
+    * Cons: The word on the street is that JavaFX has failed to gain market penetration
 
 ### Native
 
