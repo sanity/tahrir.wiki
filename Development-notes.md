@@ -15,7 +15,7 @@
 ### Native
 
 * [QT](http://qt-jambi.org/)
-    * Pros: Looks good, uses native widgets
+    * Pros: Looks good, uses native widgets, Bitcoin client uses it
     * Cons: Requires non-Java dependencies
 
 * [SWT](http://www.eclipse.org/swt/)
