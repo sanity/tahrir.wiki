@@ -16,11 +16,11 @@
 
 * [QT](http://qt-jambi.org/)
     * Pros: Looks good, uses native widgets, Bitcoin client uses it
-    * Cons: Requires non-Java dependencies
+    * Cons: Requires non-Java dependencies, seriously complicating build and deployment
 
 * [SWT](http://www.eclipse.org/swt/)
     * Pros: Looks fairly good, uses native widgets
-    * Cons: Requires non-Java dependencies
+    * Cons: Requires non-Java dependencies, seriously complicating build and deployment
     * See also:
         * [JFace](http://wiki.eclipse.org/index.php/JFace)
 
