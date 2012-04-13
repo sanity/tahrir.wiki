@@ -10,5 +10,9 @@
         * [Nimbus](http://docs.oracle.com/javase/tutorial/uiswing/lookandfeel/nimbus.html)
 
 * [QT](http://qt-jambi.org/)
-    * Pros: Looks good
+    * Pros: Looks good, uses native widgets
+    * Cons: Requires non-Java dependencies
+
+* [SWT](http://www.eclipse.org/swt/)
+    * Pros: Looks fairly good, uses native widgets
     * Cons: Requires non-Java dependencies
