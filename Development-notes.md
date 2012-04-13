@@ -35,6 +35,5 @@
     * Cons: Complicated build process, requires web browser
 
 * [Vaadin](https://vaadin.com/home) (based on GWT)
-    * Pros: Looks good
-    * Cons: requires web browser (may avoid GWT's build process complexity)
-    * Cons: Relatively obscure
+    * Pros: Looks good, simpler build process than GWT (I think)
+    * Cons: requires web browser, relatively obscure
