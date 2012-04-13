@@ -14,6 +14,10 @@
     * Cons: Still very young and not as mature as Swing, additional requirements on JRE, still proprietary
     * Cons: The word on the street is that JavaFX has failed to gain market penetration
 
+* [Apache Pivot](http://pivot.apache.org/)
+    * Pros: Looks good, may not require web browser
+    * Cons: Relatively obscure
+
 ### Native
 
 * [QT](http://qt-jambi.org/)
@@ -27,10 +31,6 @@
         * [JFace](http://wiki.eclipse.org/index.php/JFace)
 
 ### Web-browser based
-
-* [Apache Pivot](http://pivot.apache.org/)
-    * Pros: Looks good, may not require web browser
-    * Cons: Relatively obscure
 
 * [GWT](https://developers.google.com/web-toolkit/)
     * Pros: Looks good
