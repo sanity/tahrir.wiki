@@ -7,10 +7,7 @@
 * Swing
     * Pros: Pure Java, very widely used, mature
     * Cons: Often looks clunky and dated
-    * Options:
-        * [Seaglass](http://code.google.com/p/seaglass/) look and feel
-        * [Nimbus](http://docs.oracle.com/javase/tutorial/uiswing/lookandfeel/nimbus.html)
-    * See also: [Miglayout](http://www.miglayout.com/)
+    * See also: [Miglayout](http://www.miglayout.com/) (layout engine), [Seaglass](http://code.google.com/p/seaglass/) (look and feel), [Nimbus](http://docs.oracle.com/javase/tutorial/uiswing/lookandfeel/nimbus.html) (look and feel)
 
 ### Native
 
