@@ -21,7 +21,7 @@
 * [SWT](http://www.eclipse.org/swt/)
     * Pros: Looks fairly good, uses native widgets
     * Cons: Requires non-Java dependencies
-    * Options:
+    * See also:
         * [JFace](http://wiki.eclipse.org/index.php/JFace)
 
 ### Web-browser based
