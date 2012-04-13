@@ -10,6 +10,7 @@
     * Options:
         * [Seaglass](http://code.google.com/p/seaglass/) look and feel
         * [Nimbus](http://docs.oracle.com/javase/tutorial/uiswing/lookandfeel/nimbus.html)
+    * See also: [Miglayout](http://www.miglayout.com/)
 
 ### Native
 
