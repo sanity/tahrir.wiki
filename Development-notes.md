@@ -5,7 +5,7 @@
 ### Pure Java
 
 * Swing
-    * Pros: Pure Java
+    * Pros: Pure Java, very widely used, mature
     * Cons: Often looks clunky and dated
     * Options:
         * [Seaglass](http://code.google.com/p/seaglass/) look and feel
@@ -28,7 +28,7 @@
 
 * [Apache Pivot](http://pivot.apache.org/)
     * Pros: Looks good, may not require web browser
-    * Cons: TBD
+    * Cons: Relatively obscure
 
 * [GWT](https://developers.google.com/web-toolkit/)
     * Pros: Looks good
@@ -37,3 +37,4 @@
 * [Vaadin](https://vaadin.com/home) (based on GWT)
     * Pros: Looks good
     * Cons: requires web browser (may avoid GWT's build process complexity)
+    * Cons: Relatively obscure
