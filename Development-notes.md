@@ -6,7 +6,7 @@
 
 * Swing
     * Pros: Pure Java
-    * Cons: Often doesn't look good
+    * Cons: Often looks clunky and dated
     * Options:
         * [Seaglass](http://code.google.com/p/seaglass/) look and feel
         * [Nimbus](http://docs.oracle.com/javase/tutorial/uiswing/lookandfeel/nimbus.html)
