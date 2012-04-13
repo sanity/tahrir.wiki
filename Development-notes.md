@@ -11,7 +11,7 @@
         * [Seaglass](http://code.google.com/p/seaglass/) look and feel
         * [Nimbus](http://docs.oracle.com/javase/tutorial/uiswing/lookandfeel/nimbus.html)
 
-* Native
+### Native
 
 * [QT](http://qt-jambi.org/)
     * Pros: Looks good, uses native widgets
@@ -23,7 +23,7 @@
     * Options:
         * [JFace](http://wiki.eclipse.org/index.php/JFace)
 
-* Web-browser based
+### Web-browser based
 
 * [Apache Pivot](http://pivot.apache.org/)
     * Pros: Looks good, may not require web browser
