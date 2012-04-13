@@ -9,6 +9,10 @@
     * Cons: Often looks clunky and dated
     * See also: [Miglayout](http://www.miglayout.com/) (layout engine), [Seaglass](http://code.google.com/p/seaglass/) (look and feel), [Nimbus](http://docs.oracle.com/javase/tutorial/uiswing/lookandfeel/nimbus.html) (look and feel)
 
+* JavaFX
+    * Pros: Pure Java, more lightweight than Swing, can be made look a lot nicer than Swing, can be stylized using CSS - better for designers, the future of Java GUIs(?)
+    * Cons: Still very young and not as mature as Swing
+
 ### Native
 
 * [QT](http://qt-jambi.org/)
