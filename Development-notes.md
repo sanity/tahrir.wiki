@@ -7,7 +7,7 @@
 * Swing
     * Pros: Pure Java, very widely used, mature
     * Cons: Often looks clunky and dated
-    * See also: [Miglayout](http://www.miglayout.com/) (layout engine), [Seaglass](http://code.google.com/p/seaglass/) (look and feel), [Nimbus](http://docs.oracle.com/javase/tutorial/uiswing/lookandfeel/nimbus.html) (look and feel), [Advice #1](http://stackoverflow.com/questions/2202699/how-to-make-good-gui-design-in-swing), 
+    * See also: [Miglayout](http://www.miglayout.com/) (layout engine), [Seaglass](http://code.google.com/p/seaglass/) (look and feel), [Nimbus](http://docs.oracle.com/javase/tutorial/uiswing/lookandfeel/nimbus.html) (look and feel), [Web](http://weblookandfeel.com/) (look and feel), [Advice #1](http://stackoverflow.com/questions/2202699/how-to-make-good-gui-design-in-swing), 
 
 * JavaFX
     * Pros: Pure Java, more lightweight than Swing, can be made look a lot nicer than Swing, can be stylized using CSS - better for designers, the future of Java GUIs(?)
