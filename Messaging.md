@@ -6,7 +6,7 @@ To achieve this, as with Tahrir's serialization mechanism, Tahrir is unafraid to
 
 Tahrir's approach is similar to the [RPC implementation used in GWT](http://code.google.com/webtoolkit/doc/1.6/DevGuideServerCommunication.html).  [Dynamic proxy classes](http://download.oracle.com/javase/1.4.2/docs/guide/reflection/proxy.html) are used to allow messages to be sent to remote Tahrir nodes just by calling a method, as if it was a local object.  
 
-We do impose some restrictions on the types of methods that can be called, for example, they may not return values.  This avoids any requirement to have threads waiting around for responses.  Instead, a remove Tahrir node may respond by calling a method on the local node.  It is possible that this will change in future.
+We do impose some restrictions on the types of methods that can be called, for example, they must be asynchronous and and therefore they may not return values.  This avoids any requirement to have threads waiting around for responses.  Instead, a remove Tahrir node may respond by calling a method on the local node.  It is possible that this will change in future.
 
 ### Usage
 
