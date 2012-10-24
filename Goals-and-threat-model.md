@@ -2,7 +2,7 @@
  
 Tahrir will be released in several stages, each with successively more ambitious goals, and a more elaborate threat model.
  
-## 1. Initial release (September 2012)
+## 1. Initial release (December 2012)
  
 ### 1.1 Goals
  
