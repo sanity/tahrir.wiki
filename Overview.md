@@ -2,7 +2,7 @@
 
 # Introduction
 
-Tahrir will be a distributed, decentralized, scalable, and anonymous "workalike" for Twitter.  Unlike Twitter it will be software that you download and run on your Internet-connected desktop computer or laptop (and later your cellphone).
+Tahrir will be a distributed, decentralized, scalable, and anonymous "workalike" for services like Twitter and Facebook.  Unlike these services it will be software that you download and run on your Internet-connected desktop computer or laptop (and later your cellphone).
 
 I'll elaborate on each of our design goals here, while contrasting Tahrir's design with existing anonymity systems like Freenet and Tor.  For some planned post-initial-release features see [[Future Capabilities]].  You can also read about our [[Design Philosophy]].
 
