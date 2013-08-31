@@ -4,6 +4,8 @@ Tahrir aims to be a distributed, decentralized, scalable, and anonymous "workali
 
 If you are a proficient Java developer, you can help.  Please start by reading the links below (don't worry, they are fairly easy reading), then review the [Issues](https://github.com/sanity/tahrir/issues) and take a look at the [Source](https://github.com/sanity/tahrir).
 
+Build status: [![Build Status](https://travis-ci.org/sanity/tahrir.png?branch=master)](https://travis-ci.org/sanity/tahrir)
+
 * [[Overview]]
 * [[Design Philosophy]]
 * [[Goals and Threat Model]] 
