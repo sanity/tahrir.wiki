@@ -44,7 +44,7 @@ Tahrir will also have the ability to spread "virally".  A friend will be able to
 
 ### Naive broadcast
 
-In its earliest released form, Tahrir will use a system similar to Usenet for distributing tweets.  Basically the idea is that each "tweet" has a "time since useful" (TSU) integer associated with it, which is decremented every time a tweet is forwarded to another Tahrir node.
+In its earliest released form, Tahrir will use a system similar to Usenet for distributing tweets.  Basically the idea is that each "tweet" has a "time since useful" (TSU) integer associated with it, which is incremented every time a tweet is forwarded to another Tahrir node.
 
 Typically any node will have a long list of tweets it might want to broadcast to other peers, but these broadcasts are constrained by Tahrir's low bandwidth threshold.  It will always start with the one with the lowest TSU value.  If a node's user reads the tweet, then the TSU value is reset to 0.
 
