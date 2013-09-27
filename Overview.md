@@ -24,7 +24,7 @@ This lowest-level of the Tahrir stack will operate over the UDP protocol.  It is
 
 # Mixnet
 
-Like Tor and I2P, Tahrir will offer its users the ability to route their messages through a Mix-Net.  This system will be built on-top of the small-world routing layer.
+Like Tor and I2P, Tahrir will offer its users the ability to route their messages through a [Mix-Net](http://en.wikipedia.org/wiki/Mix_network).  This system will be built on-top of the small-world routing layer.
 
 Unlike Tor and I2P, Tahrir has much less stringent latency requirements (due to its Usenet-like "store and forward" approach, described below), and this makes timing attacks, one of the most serious challenges faced by Tor and I2P, much more difficult.  People are a lot more tolerant of a delayed tweet than they are about a delayed web-page loading.
 
