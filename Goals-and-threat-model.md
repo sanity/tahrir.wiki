@@ -2,8 +2,8 @@
  
 Tahrir will be released in several stages, each with successively more ambitious goals, and a more elaborate threat model.
  
-## 1. Initial release (October 2013)
- 
+## 1. Initial release
+
 ### 1.1 Goals
  
 * Provide a censorship and disruption-resistent microblogging platform as an alternative to centralized services like Twitter.com and Facebook.com
